@@ -1,4 +1,4 @@
-/*
+
 setTimeout(function(){
     console.log("hi");
     setTimeout(function(){
@@ -25,7 +25,7 @@ setTimeoutPromise(1000).then(function(){
 }).then(function(){
     console.log("3");
 })
-    */
+    
 
 // await version
 function lalal(ms){
